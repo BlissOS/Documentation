@@ -49,12 +49,12 @@ The file is a text file represents a table, with the following columns:
 | --- | --- | --- | --- |
 | `<src>` | Source file/directory/partition | Must be absolute path | Yes |
 | `<mnt_point>` | Target or mount point | Must be absolute path | Yes |
-| `<type>` | Filesystem type | Linux supported filesystems only | 🚫 Case-dependent |
-| `<mnt_flags and options>` | Mount flags and options | Similar to using `mount -o`| 🚫 Case-dependent |
-| `<fs_mgr_flags>` | Android filesystem manager flags | [vold-specific](https://source.android.com/docs/core/storage/config) flags | 🚫 Case-dependent |
+| `<type>` | Filesystem type | Linux supported filesystems only | Case-dependent |
+| `<mnt_flags and options>` | Mount flags and options | Similar to using `mount -o`| Case-dependent |
+| `<fs_mgr_flags>` | Android filesystem manager flags | [vold-specific](https://source.android.com/docs/core/storage/config) flags | Case-dependent |
 
 !!!warning
-	"🚫 Case-dependent" fields are required **only** if the file being mapped is a R/W mountable disk image file (`.img`) or a partition. For partition mounting, all fields are required.
+	"Case-dependent" fields are required **only** if the file being mapped is a R/W mountable disk image file (`.img`) or a partition. For partition mounting, all fields are required.
 
 !!!info
 
