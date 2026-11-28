@@ -1,8 +1,8 @@
 site_name: Bliss OS Documentation
 repo_name: BlissOS/Documentation
-repo_url: https://github.com/BlissRoms-x86/Documentation
-site_url: https://hmtheboy154.github.io/Documentation/
-site_description: "The official knowledge base for BlissOS. Learn how to install, configure, and optimize your Android on desktop experience."
+repo_url: https://github.com/BlissOS/Documentation
+site_url: https://docs.blissos.org/
+site_description: "Install, configure, and use Bliss OS on PCs. Community documentation for Android on x86_64."
 theme:
   name: material
   favicon: assets/images/favicon.png
@@ -61,6 +61,7 @@ extra:
 copyright: Copyright © 2013 - 2026 BlissLabs
 nav:
   - Main Page: README.md
+  - Getting Started: getting-started/README.md
   - Installation guide:
       - installation/README.md
       - Automatic with Installers:
@@ -69,6 +70,16 @@ nav:
           - The basics: installation/manual/the-basics.md
           - Setup Linux's GRUB2: installation/manual/setup-linux-grub2.md
       - Install on a Virtual Machine: installation/vm.md
+  - Using Bliss OS:
+      - using/README.md
+      - Blissify: using/blissify.md
+      - Dual Shade: using/dual-shade.md
+      - UI Style: using/ui-style.md
+      - Install a zip in Recovery: using/install-zip-in-recovery.md
+      - Google apps: using/google-apps.md
+      - MicroG: using/microg.md
+      - GameNative-x64: using/gamenative.md
+      - Updates: using/updates.md
   - Configuration:
       - configuration/README.md
       - Audio: configuration/audio.md
@@ -110,7 +121,7 @@ nav:
   - Development:
       - development/README.md
       - Maintaining Proper Authorship: development/maintaining-proper-authorship.md
-      - Obtain the Source Code: development/obatain-source-and-build.md
+      - Obtain the Source Code: development/obtain-source-and-build.md
       - Porting Linux Drivers: development/porting-linux-drivers.md
       - Contribute to the Documentation: development/contribute-to-the-documentation.md
   - Feedback:

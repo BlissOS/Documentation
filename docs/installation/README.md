@@ -1,9 +1,13 @@
 ---
 icon: material/progress-download
 ---
-# BlissOS Installation Guide
+# Bliss OS Installation Guide
 
-We've split the installation guide to 2 different methods. You can select one of these to continue:
+If you are new, read [Getting Started](../getting-started/README.md) first.
 
-- [Using the Installer](auto/bootable-installer.md) which comes within the bootable ISO of BlissOS (recommended).
-- [Manually setting up](manual/the-basics.md) your BlissOS instance with everything customized on your own.
+Two install methods:
+
+- [Using the Installer](auto/bootable-installer.md) on the bootable ISO (recommended).
+- [Manual setup](manual/the-basics.md) if you want full control of partitions and bootloader.
+
+You can also [install in a virtual machine](vm.md).

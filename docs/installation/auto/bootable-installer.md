@@ -1,6 +1,6 @@
 # Using the Bootable Installer
 
-The new installer which is included within BlissOS bootable ISO is the new [aaropa](https://github.com/Ananda-Aropa)-based installer, that comes with a full graphical environment contains [Calamares installer](https://calamares.io/) and a set of tools for debugging and diagnosing, completely leverage the user experience of Android-x86 installing procedure. This section will show you how to get BlissOS installed using this bootable installer.
+The Bliss OS ISO includes an [Aaropa](https://github.com/Ananda-Aropa)-based live environment with the [Calamares](https://calamares.io/) installer and a few diagnostic tools. This page shows how to flash the ISO, boot it, and install Bliss OS.
 
 ## Prerequisites
 
@@ -34,7 +34,7 @@ Then click `Flash!` to flash the image.
 
 ![](../../assets/images/install/tools/etcher/03.png){ width="500" }
 
-Once done, congrats, you now have a bootable BlissOS drive 🥳
+Once done, you have a bootable Bliss OS drive.
 
 ### Using Rufus
 
@@ -59,7 +59,7 @@ Rufus will ask one last time about removing all data in the USB. If you are prep
 
 ![](../../assets/images/install/tools/rufus/04.png){ width="500" }
 
-Once done, congrats, you now have a bootable BlissOS drive 🥳
+Once done, you have a bootable Bliss OS drive.
 
 ### Using Ventoy
 
@@ -79,7 +79,7 @@ Open the drive ***Ventoy*** on file manager, copy the ISO to the drive.
 
 ![](../../assets/images/install/tools/ventoy/03.png){ width="500" }
 
-Once done, congrats, you now have a bootable drive with Ventoy & BlissOS 🥳
+Once done, you have a Ventoy drive that can boot the Bliss OS ISO.
 
 ## Boot into the installer
 
@@ -249,7 +249,7 @@ Once you've finished configuring the installation, click `Install` to begin the 
 
 ### Finished
 
-Once the installation is complete, congrats 🥳 ! You now have BlissOS on your PC, click `Done` to finish the installation and restart the device to be able to boot into your new installation of BlissOS!
+Once the installation is complete, Finished. You now have BlissOS on your PC, click `Done` to finish the installation and restart the device to be able to boot into your new installation of BlissOS!
 
 ![](../../assets/images/install/done.png){ width="500" }
 

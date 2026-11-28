@@ -2,26 +2,25 @@
 label: Main Page
 icon: material/home
 ---
-# BlissOS Documentation
+# Bliss OS Documentation
 
-Welcome to the [BlissOS](https://blissos.org) Documentation, your main source of information for everything related to the project. We hope you can find all the answers you're looking for in this page\!
+Welcome to the [Bliss OS](https://blissos.org) documentation. This site covers install, setup, and day-to-day use on PCs.
 
-## But what is BlissOS ?
+## What is Bliss OS?
 
-It's surprising you'd ask, given that you're already on the Documentation page! [BlissOS](https://blissos.org) is an operating system built on the [Android Open Source Project](https://source.android.com/). Developed by our team at [BlissLabs](https://blisslabs.org/), it's packed with a wide range of customization options and features to deliver an exceptional Android experience on PCs.
+[Bliss OS](https://blissos.org) is an Android-based operating system for x86_64 PCs, built on the [Android Open Source Project](https://source.android.com/) by [BlissLabs](https://blisslabs.org/). The project has shipped Android-on-PC builds for many major versions since Android 7.1.
 
-Our journey began over a decade ago with Android 7.1, and we remain dedicated to actively improving and evolving the OS.
+!!!info "Bliss OS and Bass"
+    **Bliss OS** is the community project. **Bass** is the commercial product line from the same broader team (enterprise images, contract hardware work, and paid addons). Open-source **Bass-Core** work is a major foundation for this Bliss OS generation. Features such as Dual Shade, UI Style (retro-style), and related PC desktop pieces were hardened for Bass and released for Bliss OS. For Bass products, see [Bass OS](https://bassos.navotpala.tech/).
 
-!!!info "Did you know ?"
-    Alongside our community-focused work on [BlissOS](https://blissos.org), we also develop [**Bass OS**](https://bassos.navotpala.tech/), our commercial, product-focused version tailored for enterprise and specific hardware solutions. The innovations and stability improvements from [Bass OS](https://bassos.navotpala.tech/) often make their way back into Bliss OS, strengthening the entire ecosystem and benefiting our whole community.
+## New here?
 
+Start with [Getting Started](getting-started/README.md). It walks download, USB, install, and first-boot options without assuming Linux experience.
 
-## Great, but where should I start ? I'm new here !
+Then:
 
-To start, first you need to know about the [hardware requirement](knowledgebase/hardware-requirement.md) to be able to run the OS.
+- [Hardware requirements](knowledgebase/hardware-requirement.md)
+- [Installation guide](installation/README.md) (bootable installer is recommended)
+- [Using Bliss OS](using/README.md) (Blissify, Dual Shade, UI Style, Google apps or MicroG, GameNative)
 
-Once you know your hardware is compatible, head over to the [installation section](installation/README.md) and choose your preferred method. For beginners, creating an installation media is a great choice.  
-
-If you see different variants on our site (Generic, Surface, Go, Zenith) and wonder which one you need, check out [this page](./knowledgebase/other-bliss-variant/README.md) for a detailed breakdown.
-
-You may have some questions and some of them might be on the [FAQs page](faq.md).
+Questions often show up on the [FAQs](faq.md) page. Feedback channels are under [Feedback](feedback/README.md).

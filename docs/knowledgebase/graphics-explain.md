@@ -46,7 +46,7 @@ This is the [gbm_gralloc](https://github.com/robherring/gbm_gralloc) implementat
 
 * **`minigbm`**: The default Minigbm implementation. It supports a wide range of backends including `virtio_gpu`, `i915`, `xe`, `amdgpu`, `nouveau`, and `vmwgfx`.
 * **`minigbm_gbm_mesa`**: A specialized backend created by [Roman Stratiienko](https://github.com/rsglobal).
-    * This effectively adapts [gbm_gralloc](#gbm) to run *inside* Minigbm as a backend. It leverages Mesa3D's libgbm APIs directly, aiming for optimal allocation on any hardware Mesa supports.
+    * This effectively adapts [gbm_gralloc](#gbm) to run *inside* Minigbm as a backend. It uses Mesa3D's libgbm APIs directly, aiming for optimal allocation on any hardware Mesa supports.
 * **`minigbm_arcvm`**: The specific Minigbm configuration used in ChromeOS's ARCVM (Android Runtime for Chrome Virtual Machine). This backend is designed specifically for virtualized environments. It is optimized to work with `virtio-gpu` to efficiently share graphics buffers between the host system and the Android guest VM.
     * By default BlissOS inside a virtual machine (QEMU/KVM) with virtio-gpu enabled will use this option.
 
@@ -105,7 +105,7 @@ The `HWC_HIDL=` parameter specifies which version of the Composer HIDL service d
 !!! info "The History of VULKAN=1"
     In the early days of Android-x86, the boot option `VULKAN=1` was used to force the system to switch from the legacy [drm_gralloc](https://android.googlesource.com/platform/external/drm_gralloc/) (which did not support Vulkan) to [gbm_gralloc](#gbm).
 
-    As development progressed, [drm_gralloc](https://android.googlesource.com/platform/external/drm_gralloc/) was deprecated and removed, leaving [gbm_gralloc](#gbm) and [minigbm](#minigbm) as the standards—both of which support Vulkan out of the box. Consequently, the old `VULKAN=1` flag became obsolete.
+    As development progressed, [drm_gralloc](https://android.googlesource.com/platform/external/drm_gralloc/) was deprecated and removed, leaving [gbm_gralloc](#gbm) and [minigbm](#minigbm) as the standards, both of which support Vulkan out of the box. Consequently, the old `VULKAN=1` flag became obsolete.
 
     **However**, BlissOS has recently reintroduced the `VULKAN=` option with a new purpose: **switching between specific Vulkan HALs (drivers).**
 

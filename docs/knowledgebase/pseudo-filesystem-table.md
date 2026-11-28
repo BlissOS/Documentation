@@ -47,8 +47,8 @@ The file is a text file represents a table, with the following columns:
 
 | Column | Description | Condition | Required for file mapping and directory binding |
 | --- | --- | --- | --- |
-| `<src>` | Source file/directory/partition | Must be absolute path | ✅ Yes |
-| `<mnt_point>` | Target or mount point | Must be absolute path | ✅ Yes |
+| `<src>` | Source file/directory/partition | Must be absolute path | Yes |
+| `<mnt_point>` | Target or mount point | Must be absolute path | Yes |
 | `<type>` | Filesystem type | Linux supported filesystems only | 🚫 Case-dependent |
 | `<mnt_flags and options>` | Mount flags and options | Similar to using `mount -o`| 🚫 Case-dependent |
 | `<fs_mgr_flags>` | Android filesystem manager flags | [vold-specific](https://source.android.com/docs/core/storage/config) flags | 🚫 Case-dependent |

@@ -2,8 +2,11 @@
 site/
 .cache/
 .sass-cache/
+.venv/
 
 # Common OS/editor files
 .DS_Store
 *.swp
 __pycache__/
+.venv/
+site/

@@ -89,4 +89,4 @@ include blissos.conf
 
 Once you got rEFInd setup, reboot the device. You will be able to see BlissOS entry on rEFInd & submenus can be seen using F2 or Insert key.
 
-If everything works correctly then congrats 🥳.
+If everything works correctly then Done.

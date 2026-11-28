@@ -237,4 +237,4 @@ Once done, reboot and check to see if your custom entry is there.
 If you still have trouble setting up the entry, we provided some tutorial for specific bootloaders that you can use as an example. Head over to the Table of contents to see it.
 
 
-If everything works correctly then congrats 🥳. You've succeeded in manually installing BlissOS.
+If everything works correctly then Done. You've succeeded in manually installing BlissOS.

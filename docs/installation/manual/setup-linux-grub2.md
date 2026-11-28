@@ -125,7 +125,7 @@ sudo update-grub
 
 Once you got GRUB2 setup, reboot the device. You will be able to see BlissOS entry in the GRUB2 screen.
 
-If everything works correctly then congrats 🥳.
+If everything works correctly then Done.
 
 !!!danger
 	If you are using [AB-mode](../manual/the-basics.md#for-ab-mode-deployment), please be cautious that sometimes when updating packages will reload GRUB2 configuration, which will reset the current slot of your BlissOS to slot A. If you are on slot B, sudden slot changing might accidentally downgrade the OS and can cause issues. We advise you to look at the `grub.cfg` file to double check whenever you're done with a Linux update!
