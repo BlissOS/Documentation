@@ -35,7 +35,7 @@ Signatures are stored once in the central BlissLabs signatures repo. You do not 
 Corporate contributors: signing with your personal GitHub account is not enough when the work was done as an employee. Complete the Corporate CLA section of [CLA.md](https://github.com/BlissRoms-x86/website/blob/master/CLA.md) and email it to **contact@blisslabs.org**.
 
 !!! note "CLA Assistant on BlissOS"
-    The CLA document already applies to Bliss OS. The GitHub Actions workflow that posts the bot comment is rolled out on some BlissLabs orgs (via [BlissRoms-x86/org-tools](https://github.com/BlissRoms-x86/org-tools)) and is still being pushed to the BlissOS organization. Until that lands, maintainers may ask you to confirm the CLA by comment or by email. Prefer signing with the exact phrase above so the bot can pick it up later.
+    The CLA document already applies to Bliss OS. The GitHub Actions bot that posts the sign comment is already live on **los-tv-x86** and **Bliss-Bass** (and managed via [BlissRoms-x86/org-tools](https://github.com/BlissRoms-x86/org-tools)). It is **not** on the BlissOS organization yet. Until that rollout, maintainers may ask you to confirm the CLA by comment or by email. Prefer signing with the exact phrase above so the bot can pick it up later; signatures still land in the shared BlissLabs signatures repo.
 
 Third-party or upstream material that is not your original work must be marked per the CLA. Do not mix it into an unsigned original patch.
 
