@@ -1,20 +1,28 @@
 ---
-title: Github Issues
+title: GitHub Issues
 icon: material/github
 ---
 
-# Github Issues
+# GitHub Issues
 
-Github issues is the best place to ask and to report any bugs on BlissOS. It helps us better tracking what's wrong with the OS and it also helps others knowing what's the bug that they may have.
+GitHub Issues is the best place to file bugs you can reproduce. Tickets stay searchable for other users with the same PC.
 
-Currently we are opening 2 Github repo to report issues:
+## Which repo?
 
-* BlissOS 14.x/15.x : [https://github.com/BlissRoms-x86/support/issues](https://github.com/BlissRoms-x86/support/issues)
+| Generation | Issues |
+|---|---|
+| Bliss OS 14.x / 15.x | [BlissRoms-x86/support](https://github.com/BlissRoms-x86/support/issues) |
+| Bliss OS 16.x and newer (including current tree work) | [BlissOS/bug_reports](https://github.com/BlissOS/bug_reports/issues) |
 
-* BlissOS 16.x and above : [https://github.com/BlissOS/bug_reports/issues](https://github.com/BlissOS/bug_reports/issues)
+If you built from the xylobium-x86 / Aaropa-era manifests, use **BlissOS/bug_reports** unless a maintainer points you elsewhere.
 
-!!!warning
+## Bootable installer problems
 
-    If you encounter any issue related to the bootable installer, we recommend you to reply to these issues instead:<br>
-        * BlissOS 14.x/15.x : [https://github.com/BlissRoms-x86/support/issues/36](https://github.com/BlissRoms-x86/support/issues/36)<br>
-        * BlissOS 16.x and above : [https://github.com/BlissOS/bug_reports/issues/11](https://github.com/BlissOS/bug_reports/issues/11)
+Prefer commenting on the existing installer tracking issues instead of opening a duplicate:
+
+- Bliss OS 14.x / 15.x: [support#36](https://github.com/BlissRoms-x86/support/issues/36)
+- Bliss OS 16.x and newer: [bug_reports#11](https://github.com/BlissOS/bug_reports/issues/11)
+
+## Before you submit
+
+Check [FAQs](../faq.md) and search open/closed issues for your laptop model or error string. Attach the details listed on the [Feedback](README.md) hub page.

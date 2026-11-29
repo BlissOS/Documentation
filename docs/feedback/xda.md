@@ -1,19 +1,18 @@
 ---
-icon : simple/xdadevelopers
+icon: simple/xdadevelopers
 ---
 
-# XDA Threads
+# XDA threads
 
-While we release our builds on XDA, we are not online much on that forum nowadays. However, we might be able to read your reply. Here are the running threads we are currently maintaining:
+Bliss OS still has XDA threads for discovery and long-form posts. Maintainers are not always active there day to day; GitHub and Telegram/Discord are usually faster for new-tree work.
 
-#### BlissOS
+## Bliss OS
 
-* BlissOS 14.x/15.x - [https://xdaforums.com/t/bliss-os-x86-for-pcs-14-x-15-x-development-stable-builds.4004419/](https://xdaforums.com/t/bliss-os-x86-for-pcs-14-x-15-x-development-stable-builds.4004419/)
+- Bliss OS 14.x / 15.x: [XDA thread](https://xdaforums.com/t/bliss-os-x86-for-pcs-14-x-15-x-development-stable-builds.4004419/)
+- Bliss OS 16.x: [XDA thread](https://xdaforums.com/t/bliss-os-x86_64-v2-for-pcs-16-x-development-beta-builds.4608697/)
 
-- BlissOS 16.x - [https://xdaforums.com/t/bliss-os-x86_64-v2-for-pcs-16-x-development-beta-builds.4608697/](https://xdaforums.com/t/bliss-os-x86_64-v2-for-pcs-16-x-development-beta-builds.4608697/)
+## Android-Generic
 
+- AGP 1.x / 2.x: [XDA thread](https://forum.xda-developers.com/t/android-generic-project-pc-gsi-build-automation-toolkit.4132031/)
 
-#### Android-Generic Project
-
-* AGP 1.x/2.x - [https://forum.xda-developers.com/t/android-generic-project-pc-gsi-build-automation-toolkit.4132031/](https://forum.xda-developers.com/t/android-generic-project-pc-gsi-build-automation-toolkit.4132031/)
-
+When you post on XDA, include the same build and hardware details as on the [Feedback](README.md) hub so the report can be mirrored to GitHub if needed.

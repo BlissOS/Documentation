@@ -3,10 +3,14 @@ title: Messaging Platforms
 icon: octicons/mention-16
 ---
 
-# Messaging Platforms
+# Messaging platforms
 
-We are always online in our groups or chat rooms, especially on Telegram. If you have something to ask that is not in the Documentation, check out our public groups or chat rooms here:
+Chat is fine for quick questions. For bugs that need logs and follow-up, still open a [GitHub issue](github-issue.md).
 
-* Telegram : [https://t.me/blissx86](https://t.me/blissx86)
-* Discord : [https://discord.com/invite/F9n5gbdNy2](https://discord.com/invite/F9n5gbdNy2)
-* Matrix (we have bot that bridge to Telegram) : [https://matrix.to/#/#blissos:matrix.org](https://matrix.to/#/#blissos:matrix.org)
+| Platform | Link |
+|---|---|
+| Telegram | [t.me/blissx86](https://t.me/blissx86) |
+| Discord | [discord.com/invite/F9n5gbdNy2](https://discord.com/invite/F9n5gbdNy2) |
+| Matrix (bridged toward Telegram) | [matrix.to/#/#blissos:matrix.org](https://matrix.to/#/#blissos:matrix.org) |
+
+Development-oriented rooms may be quieter while public images for the new tree are still ramping up ([blissos.org/about](https://blissos.org/about)). Say whether you are on an archive ISO or a source build.
