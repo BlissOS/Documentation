@@ -62,6 +62,7 @@ copyright: Copyright © 2013 - 2026 BlissLabs
 nav:
   - Main Page: README.md
   - Getting Started: getting-started/README.md
+  - Contributing: CONTRIBUTING.md
   - Installation guide:
       - installation/README.md
       - Automatic with Installers:

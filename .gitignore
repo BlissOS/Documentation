@@ -1,8 +1,11 @@
 ## Ignore mkdocs build artifacts and caches
 site/
+site/**
 .cache/
 .sass-cache/
 .venv/
+venv/
+venv/**
 
 # Common OS/editor files
 .DS_Store

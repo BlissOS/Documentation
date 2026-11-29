@@ -24,3 +24,5 @@ Then:
 - [Using Bliss OS](using/README.md) (Blissify, Dual Shade, UI Style, Google apps or MicroG, GameNative)
 
 Questions often show up on the [FAQs](faq.md) page. Feedback channels are under [Feedback](feedback/README.md).
+
+Want to improve these pages? See [Contributing](CONTRIBUTING.md) (includes the BlissLabs CLA).
