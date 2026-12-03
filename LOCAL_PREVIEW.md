@@ -1,6 +1,9 @@
-# Local preview (Phase A)
+# Local preview
 
-This tree lives at `aosptree/Documentation` for review before any push to BlissOS org.
+This tree lives at `aosptree/Documentation`. Published site (interim):
+https://blissos.github.io/Documentation/
+
+Canonical GitHub repo: https://github.com/BlissOS/Documentation
 
 ## Build / serve
 
@@ -17,7 +20,4 @@ Open the URL MkDocs prints (usually http://127.0.0.1:8000/).
 
 `mkdocs build` writes static HTML under `site/` (gitignored).
 
-## Not for Phase A
-
-- Do not push to `BlissOS/Documentation` yet.
-- Do not add this project to `blissos.xml` until local sign-off.
+CI on `xylobium-x86` / `main` runs `mkdocs gh-deploy` to the `gh-pages` branch.

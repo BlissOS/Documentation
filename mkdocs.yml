@@ -1,7 +1,7 @@
 site_name: Bliss OS Documentation
 repo_name: BlissOS/Documentation
 repo_url: https://github.com/BlissOS/Documentation
-site_url: https://docs.blissos.org/
+site_url: https://blissos.github.io/Documentation/
 site_description: "Install, configure, and use Bliss OS on PCs. Community documentation for Android on x86_64."
 theme:
   name: material
